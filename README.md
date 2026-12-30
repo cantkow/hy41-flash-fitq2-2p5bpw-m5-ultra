@@ -3,7 +3,7 @@
 - **Live Telemetry Dossier (`20261230-015315-logic`):** [recipes.c21r.com](https://recipes.c21r.com/target/hy41-flash-fitq2-2p5bpw-dense4bpw-m5-ultra-256/20261230-015315-logic/) | [10-Question Logic Gate](https://recipes.c21r.com/logic/hy41-flash-fitq2-2p5bpw-dense4bpw-m5-ultra-256/)
 - **Universal Weights (`86.76 GiB`):** [`BobClawblaw/Hy4.1-flash-FITQ2-2.5bpw-dense4bpw`](https://huggingface.co/BobClawblaw/Hy4.1-flash-FITQ2-2.5bpw-dense4bpw) @ `76dcb64604b2f0fcf7919ae0c0bf37593dfb931d`
 - **Engine:** [`cantkow/TensorFold`](https://github.com/cantkow/TensorFold/tree/feat/hy41-quant-3bpw-dense6bpw) @ `6da6599eee` (Metal 4 NAX + 4-bit DFly2.1)
-- **Official Lossless BF16 Baseline:** [1x M5 Ultra 512 GB](https://recipes.c21r.com/target/hy41-flash-bf16-m5-ultra-512/) | [PR #12519](https://github.com/ashhart/TensorFold/pull/12519) | [PR #12520](https://github.com/ashhart/TensorFold/pull/12520) | [PR #12521](https://github.com/ashhart/TensorFold/pull/12521)
+- **Official Lossless BF16 Baseline:** [1x M5 Ultra 512 GB](https://recipes.c21r.com/target/hy41-flash-bf16-m5-ultra-512/) | [PR #12519](https://github.com/ashhart/TensorFold/pull/12519) | [PR #12520](https://github.com/ashhart/TensorFold/pull/12520) | [PR #12521](https://github.com/ashhart/TensorFold/pull/12521) | [PR #12645](https://github.com/ashhart/TensorFold/pull/12645) | [PR #12646](https://github.com/ashhart/TensorFold/pull/12646) | [PR #12647](https://github.com/ashhart/TensorFold/pull/12647)
 - **Sibling Recipes:** [1x / 2x DGX Spark (FITQ 2.0)](https://github.com/cantkow/hy41-flash-fitq2-2p5bpw-dgx-spark) | [1x M5 Ultra (EXL3 2.5 bpw)](https://github.com/cantkow/hy41-flash-exl3-2p5bpw-m5-ultra)
 
 ## Verified Qualification (`recipe-harness`, 256 GB M5 Ultra)
