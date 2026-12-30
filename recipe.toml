@@ -1,0 +1,50 @@
+# Pinned model, engine, and runtime defaults for Hy4.1-flash FITQ 2.0 2.5 bpw (fq2p5, dense4bpw) on 1x Apple M5 Ultra (256 GB or 512 GB).
+
+[model]
+repo = "BobClawblaw/Hy4.1-flash-FITQ2-2.5bpw-dense4bpw"
+revision = "76dcb64604b2f0fcf7919ae0c0bf37593dfb931d"
+base_model = "tencent/Hy4.1-flash"
+base_revision = "e08355106a4203e212bc512c809912a28d2509ff"
+format = "fitq2"
+code = "fq2p5"
+bits = 2.5
+size_gib = 86.76
+backbone_format = "4-bit MLX affine (group_size=64) dense backbone, embeddings, lm_head, and 5-layer DFly2.1 drafter + 4-bit MLX affine (group_size=32) Engram tables + lossless BF16 27-layer SigLIP2 ViT vision tower"
+license = "Tencent Hy License 1.0 (weights); MIT (recipe scripts)"
+
+[engine]
+repo = "https://github.com/cantkow/TensorFold.git"
+branch = "feat/hy41-quant-3bpw-dense6bpw"
+commit = "6da6599eee"
+minimum_zig_version = "0.17.0"
+build_cmd = "zig build native -Doptimize=ReleaseFast"
+binary = "tensorfold-native"
+backend = "Metal 4 NAX (Apple Silicon)"
+
+[hardware]
+machine = "1x Apple M5 Ultra (256 GB or 512 GB unified), macOS"
+wired_gib = 54.8
+load_time_s = 27.9
+host = "0.0.0.0"
+port = 8888
+
+[serve]
+context = 131072
+parallel = 1
+draft_bits = 4
+drafts = true
+vision = true
+thinking = true
+structured = true
+tools = true
+prompt_cache = true
+
+[links]
+dossier = "https://recipes.c21r.com/target/hy41-flash-fitq2-2p5bpw-dense4bpw-m5-ultra-256/20261230-015315-logic/"
+target = "https://recipes.c21r.com/target/hy41-flash-fitq2-2p5bpw-dense4bpw-m5-ultra-256/"
+logic = "https://recipes.c21r.com/logic/hy41-flash-fitq2-2p5bpw-dense4bpw-m5-ultra-256/"
+huggingface = "https://huggingface.co/BobClawblaw/Hy4.1-flash-FITQ2-2.5bpw-dense4bpw"
+github = "https://github.com/cantkow/hy41-flash-fitq2-2p5bpw-m5-ultra"
+sibling_dgx_spark = "https://github.com/cantkow/hy41-flash-fitq2-2p5bpw-dgx-spark"
+sibling_other_quant = "https://github.com/cantkow/hy41-flash-exl3-2p5bpw-m5-ultra"
+official_lossless_report = "https://recipes.c21r.com/target/hy41-flash-bf16-m5-ultra-512/"
